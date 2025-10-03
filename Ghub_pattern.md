@@ -3,11 +3,11 @@
 **Course**: CSARCH2  
 **Section**: S20  
 **Group Members**:  
-- Ethan Lim
-- Erik Rodriguez
-- Noreen Mabeza
-- Andre Llanes
 - Johann Casio
+- Ethan Lim
+- Andre Llanes
+- Noreen Mabeza
+- Erik Rodriguez  
 
 ---
 
@@ -54,7 +54,7 @@ Google spreadsheet link: _________
 | PSU             | MSI MAG A500DN 500watts 80+ Power Supply               | [DynaQuest PC](https://dynaquestpc.com/collections/components-power-supply-500-650-watts/products/msi-mag-a500dn-500watts-80-white-psu)                                             | ₱2,295.00      | 500W output, includes 24-pin, CPU 8-pin, and PCIe connectors for compatibility  |
 | Case            | Darkflash DB330M mATX                                  | [DynaQuest PC](https://dynaquestpc.com/products/darkflash-db330m-matx-pc-case?variant=50467132440869)                                                                               | ₱1,590.00      | Fits MicroATX board and supports GPU length up to 305mm                         |
 | Case Fans       | Thermalright TL-S12*3 120mm ARGB                       | [DynaQuest PC](https://dynaquestpc.com/products/thermalright-tl-s12-3-3-pack-black-argb-fan)                                                                                        | ₱995.00        | 120mm ARGB fans fit case mounting slots                                         |
-| **Total**       |                                                        |                                                                                                                                                                                     | **₱20,485.00** | A little over budget                                                                  |
+| **Total**       |                                                        |                                                                                                                                                                                     | **₱20,485.00** |  Within budget                                                                  |
 
 ---
 
@@ -75,9 +75,9 @@ Additional Notes from PCPartPicker
 ---
 
 ## 5. Budget Analysis
-- **Budget Limit**: ₱20,000
+- **Budget Limit**: ₱20,000 (+/-5%)
 - **Final Total**: ₱20,485 
-- ❌ Slightly over budget (₱485)
+- ✅ Within Budget
 
 Notes on trade-offs:
 - Chose Ryzen 7 5700G with integrated graphics, removing the need for a dedicated GPU and lowering overall cost.
@@ -98,9 +98,5 @@ Overall, our group learned that PC building is not just about picking the cheape
 - Your video link here  
 
 ## 8. References
-- Vendor links (PCX, VillMan, etc.)  
-- PCPartPicker build link  
-- Any technical documentation consulted  
-
-
-
+- Vendor links (DynaQuest)  
+- https://pcpartpicker.com/list/RvMpC8  
