@@ -40,7 +40,7 @@ PCPartPicker Permalink: https://pcpartpicker.com/list/RvMpC8
 
 ## 3. Local Manila Build
 This build uses **locally available parts** from Manila vendors.
-Google spreadsheet link: _________  
+Google spreadsheet link: https://docs.google.com/spreadsheets/d/1iIFGiA8TXMvoQ5YF-vg2967sA6GriAmEBm-KQniyLL8/edit?usp=sharing 
 
 ### Local Build Table
 | Component       | Model                                                  | Vendor & Link                                                                                                                                                                       | Price (Php)    | Compatibility Notes                                                             |
@@ -99,4 +99,5 @@ Overall, our group learned that PC building is not just about picking the cheape
 
 ## 8. References
 - Vendor links (DynaQuest)  
+
 - https://pcpartpicker.com/list/RvMpC8  
