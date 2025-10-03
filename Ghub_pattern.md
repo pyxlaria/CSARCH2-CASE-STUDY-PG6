@@ -95,9 +95,10 @@ Overall, our group learned that PC building is not just about picking the cheape
 
 ---
 ## 7. Video pitch
-- Your video link here  
+https://youtu.be/As29yU8N0eY
 
 ## 8. References
 - Vendor links (DynaQuest)  
 
 - https://pcpartpicker.com/list/RvMpC8  
+
