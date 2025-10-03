@@ -12,9 +12,9 @@
 ---
 
 ## 1. Introduction
-This project focuses on designing a custom desktop PC build intended for general-purpose use and light productivity tasks such as programming, multimedia consumption, and web browsing. To balance cost and performance, the build uses current-generation components while avoiding obsolete parts. Since the chosen CPU (Ryzen 7 5700G) comes with integrated graphics, the system can handle everyday workloads and casual gaming without the need for a dedicated GPU, making it both practical and budget-friendly.
+  This project focuses on designing a custom desktop PC build intended for general-purpose use and light productivity tasks such as programming, multimedia consumption, and web browsing. To balance cost and performance, the build uses current-generation components while avoiding obsolete parts. Since the chosen CPU (Ryzen 7 5700G) comes with integrated graphics, the system can handle everyday workloads and casual gaming without the need for a dedicated GPU, making it both practical and budget-friendly.
 
-The build was created under a ₱20,000 budget constraint, sourcing parts from local Metro Manila suppliers to reflect realistic pricing and availability. Considerations were made for component compatibility, upgrade potential, and value for money, ensuring that each part works seamlessly with the others while leaving room for future improvements.
+  The build was created under a ₱20,000 budget constraint, sourcing parts from local Metro Manila suppliers to reflect realistic pricing and availability. Considerations were made for component compatibility, upgrade potential, and value for money, ensuring that each part works seamlessly with the others while leaving room for future improvements.
 
 ---
 
@@ -59,14 +59,14 @@ Google spreadsheet link: _________
 ---
 
 ## 4. Compatibility Justification
-**CPU + Motherboard**: The AMD Ryzen 7 5700G uses the AM4 socket, which is fully supported by the ASUS Prime A520M-K motherboard. The board’s chipset is compatible with Ryzen 5000 series processors.
-**CPU Cooler**: The stock Wraith Stealth cooler comes bundled with the Ryzen 7 5700G and fits the AM4 socket. The case clearance also supports its size, so no aftermarket cooler is required.
-**Motherboard + RAM**: The ASUS A520M-K motherboard supports DDR4 memory, and the TeamGroup Vulcan Z kit (2×8GB DDR4-3600) is within supported speeds. Dual-channel operation is also supported for better performance.
-**Storage (SSD)**: The Kingston NV3 500GB NVMe SSD uses an M.2 PCIe 4.0 x4 interface, which is supported by the motherboard’s M.2 slot. This ensures full compatibility and fast storage performance.
-**GPU**: The Ryzen 7 5700G includes integrated Radeon Vega 8 graphics, eliminating the need for a discrete GPU. The motherboard provides video output ports, so no extra PCIe power connectors are needed.
-**PSU**: The MSI MAG A500DN is a 500W 80+ certified PSU, which is sufficient for this build since the system relies on integrated graphics. It provides all the necessary 24-pin, 8-pin CPU, and PCIe connectors for future upgrades.
-**Case**: The Darkflash DB330M supports MicroATX motherboards, making it compatible with the ASUS A520M-K. It also supports GPUs up to 305mm in length, leaving room for potential future discrete GPU upgrades.
-**Case Fans**: The Thermalright TL-S12 ARGB fans are 120mm in size, which fits the mounting slots available in the Darkflash DB330M. Their 4-pin PWM connectors allow for proper fan speed control via the motherboard.
+- **CPU + Motherboard**: The AMD Ryzen 7 5700G uses the AM4 socket, which is fully supported by the ASUS Prime A520M-K motherboard. The board’s chipset is compatible with Ryzen 5000 series processors.
+- **CPU Cooler**: The stock Wraith Stealth cooler comes bundled with the Ryzen 7 5700G and fits the AM4 socket. The case clearance also supports its size, so no aftermarket cooler is required.
+- **Motherboard + RAM**: The ASUS A520M-K motherboard supports DDR4 memory, and the TeamGroup Vulcan Z kit (2×8GB DDR4-3600) is within supported speeds. Dual-channel operation is also supported for better performance.
+- **Storage (SSD)**: The Kingston NV3 500GB NVMe SSD uses an M.2 PCIe 4.0 x4 interface, which is supported by the motherboard’s M.2 slot. This ensures full compatibility and fast storage performance.
+- **GPU**: The Ryzen 7 5700G includes integrated Radeon Vega 8 graphics, eliminating the need for a discrete GPU. The motherboard provides video output ports, so no extra PCIe power connectors are needed.
+- **PSU**: The MSI MAG A500DN is a 500W 80+ certified PSU, which is sufficient for this build since the system relies on integrated graphics. It provides all the necessary 24-pin, 8-pin CPU, and PCIe connectors for future upgrades.
+- **Case**: The Darkflash DB330M supports MicroATX motherboards, making it compatible with the ASUS A520M-K. It also supports GPUs up to 305mm in length, leaving room for potential future discrete GPU upgrades.
+- **Case Fans**: The Thermalright TL-S12 ARGB fans are 120mm in size, which fits the mounting slots available in the Darkflash DB330M. Their 4-pin PWM connectors allow for proper fan speed control via the motherboard.
 
 Additional Notes from PCPartPicker
 - The ASUS Prime A520M-K requires BIOS version 1401 or newer to support the Ryzen 7 5700G. If shipped with an older BIOS, an update will be necessary.
@@ -101,5 +101,6 @@ Overall, our group learned that PC building is not just about picking the cheape
 - Vendor links (PCX, VillMan, etc.)  
 - PCPartPicker build link  
 - Any technical documentation consulted  
+
 
 
